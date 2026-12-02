@@ -205,7 +205,8 @@
     <button class="tab-btn" id="btn-w45" onclick="showTab('w45')">Semana 45</button>
     <button class="tab-btn" id="btn-w46" onclick="showTab('w46')">Semana 46 <span class="pill">en curso</span></button>
     <button class="tab-btn" id="btn-w47" onclick="showTab('w47')">Semana 47</button>
-    <button class="tab-btn" id="btn-w48" onclick="showTab('w48')">Semana 48 <span class="pill">en curso</span></button>
+    <button class="tab-btn" id="btn-w48" onclick="showTab('w48')">Semana 48</button>
+    <button class="tab-btn" id="btn-w49" onclick="showTab('w49')">Semana 49 <span class="pill">en curso</span></button>
   </div>
 </div>
 
@@ -4444,27 +4445,27 @@
 </div>
 <!-- ============ FIN SEMANA 47 ============ -->
 
-<!-- ============ SEMANA 48 (EN CURSO) ============ -->
+<!-- ============ SEMANA 48 ============ -->
 <div class="tab-panel" id="w48">
 <div class="wrap">
 
-  <div class="banner">⏳ Semana en curso: cargados martes 24/11, miércoles 25/11 y jueves 26/11 (lunes 23/11 sin faena). Falta viernes 27/11 — los totales de abajo son parciales.<br>Plan: martes 760, miércoles 760, jueves 760 y viernes 620 (total 2.900).</div>
+  <div class="banner">Plan: martes 760, miércoles 760, jueves 760 y viernes 620 (total 2.900). Lunes 23/11 sin faena. <b>Faena bajada a:</b> viernes 500.</div>
 
   <div class="kpis">
     <div class="kpi">
-      <p class="label">Cumplimiento acumulado</p>
-      <p class="value">79,7%</p>
-      <span class="delta delta-blue">2.312 / 2.900 cab. (semana completa)</span>
+      <p class="label">Cumplimiento semanal</p>
+      <p class="value">96,7%</p>
+      <span class="delta delta-blue">2.804 / 2.900 cab.</span>
     </div>
     <div class="kpi">
-      <p class="label">Déficit acumulado</p>
-      <p class="value" style="color:var(--red);">-588</p>
-      <span class="delta delta-red">cabezas (20,3% del plan)</span>
+      <p class="label">Déficit vs. plan</p>
+      <p class="value" style="color:var(--red);">-96</p>
+      <span class="delta delta-red">cabezas (3,3% del plan)</span>
     </div>
     <div class="kpi">
       <p class="label">Minutos perdidos (sin descansos)</p>
-      <p class="value" style="color:var(--amber);">132</p>
-      <span class="delta delta-amber">≈ 2,2 hs (3 días)</span>
+      <p class="value" style="color:var(--amber);">150</p>
+      <span class="delta delta-amber">≈ 2,5 hs</span>
     </div>
   </div>
 
@@ -4499,17 +4500,18 @@
         <span class="cdif" style="background:var(--green-soft);color:var(--green);">+18</span>
         <p style="font-size:10px;color:var(--mute);margin:6px 0 0;">cap. teórica: 900 cab.</p>
       </div>
-      <div class="compl-card pending">
-        <p class="cday">Viernes 27/11</p>
-        <div class="pend-icon">···</div>
-        <p class="pend-txt">Pendiente de carga</p>
-        <p class="cplan" style="margin-top:6px;">plan 620</p>
+      <div class="compl-card">
+        <p class="cday">Viernes 27/11</p><p class="creal">492</p><p class="cplan">plan 620</p>
+        <div class="cbar-track"><div class="cbar-fill" style="width:79%;background:var(--red);"></div></div>
+        <span class="cdif" style="background:var(--red-soft);color:var(--red);">-128</span>
+        <p style="font-size:10px;color:var(--amber);font-weight:700;margin:6px 0 0;">Faena bajada a 500</p>
+        <p style="font-size:10px;color:var(--mute);margin:4px 0 0;">cap. teórica: 558 cab.</p>
       </div>
       <div class="compl-card total">
-        <p class="cday">Total semana</p><p class="creal">2.312</p><p class="cplan">plan 2.900</p>
-        <div class="cbar-track" style="background:#3A3D48;"><div class="cbar-fill" style="width:80%;background:var(--red);"></div></div>
-        <span class="cdif" style="background:var(--red);color:#fff;">-588 (20,3%)</span>
-        <p style="font-size:10.5px;color:#8B90A0;margin:8px 0 0;line-height:1.4;">Capacidad teórica (3 días cargados): <b style="color:#C7CAD3;">2.647 cab.</b> (26,5 hs productivas, sin descansos)</p>
+        <p class="cday">Total semana</p><p class="creal">2.804</p><p class="cplan">plan 2.900</p>
+        <div class="cbar-track" style="background:#3A3D48;"><div class="cbar-fill" style="width:97%;background:var(--red);"></div></div>
+        <span class="cdif" style="background:var(--red);color:#fff;">-96 (3,3%)</span>
+        <p style="font-size:10.5px;color:#8B90A0;margin:8px 0 0;line-height:1.4;">Capacidad teórica: <b style="color:#C7CAD3;">3.205 cab.</b> (32,1 hs productivas, sin descansos)</p>
       </div>
     </div>
   </div>
@@ -4518,7 +4520,7 @@
     <div class="card-head">
       <div>
         <p class="card-title">Ranking de frecuencia — todas las causas</p>
-        <p class="card-sub">Cuántas veces ocurrió cada problema en los 3 días cargados (falta viernes)</p>
+        <p class="card-sub">Cuántas veces ocurrió cada problema en la semana (no importa cuántos minutos costó cada vez)</p>
       </div>
     </div>
     <table class="freq">
@@ -4576,6 +4578,12 @@
         <div class="prow"><span class="plabel">Degüello (llegaron tarde los rabinos)</span><div class="ptrack"><div class="pfill" style="width:10%;background:var(--purple);"></div></div><span class="pval">4</span></div>
         <div class="prow"><span class="plabel">Cajón 2 (sensor puerta lateral)</span><div class="ptrack"><div class="pfill" style="width:8%;background:var(--blue);"></div></div><span class="pval">3</span></div>
       </div>
+      <div class="day-card">
+        <p class="dname">Viernes 27/11</p><p class="dsub">28 min totales · faena bajada a 500 · cerró en la hora de las 11h, 15 min antes · 492 cabezas, todas Israel</p>
+        <div class="prow"><span class="plabel">Side puller (soldar manopla, x2)</span><div class="ptrack"><div class="pfill" style="width:100%;background:var(--blue);"></div></div><span class="pval">13</span></div>
+        <div class="prow"><span class="plabel">Descanso (1ro)</span><div class="ptrack"><div class="pfill" style="width:77%;background:var(--teal);"></div></div><span class="pval">10</span></div>
+        <div class="prow"><span class="plabel">Down puller (se cayó un animal)</span><div class="ptrack"><div class="pfill" style="width:38%;background:var(--green);"></div></div><span class="pval">5</span></div>
+      </div>
     </div>
     <div class="legend">
       <span><span class="dot" style="background:var(--blue)"></span>Mantenimiento y equipos</span>
@@ -4591,37 +4599,37 @@
   <div class="card">
     <div class="card-head">
       <div>
-        <p class="card-title">Detalle de mantenimiento — 77 min</p>
-        <p class="card-sub">Retrainer 1 sigue al frente (20 min); el jueves se sumaron tres descarrilamientos en transferencias y cambio automático (18 min)</p>
+        <p class="card-title">Detalle de mantenimiento — 90 min</p>
+        <p class="card-sub">Retrainer 1 (20 min) y Side puller (19 min) encabezan; el side puller sumó 13 min el viernes por soldar la manopla</p>
       </div>
     </div>
     <div style="position:relative;width:100%;height:330px;">
-      <canvas id="mantChart48" role="img" aria-label="Ranking de minutos de mantenimiento por equipo, semana 48 acumulado a la fecha: retrainer 1, 20 minutos. Cajón 1, 9 minutos. Sierra de pecho, 8 minutos. Cambio automático, 7 minutos. Sierra de dividir, 7 minutos. Cinta de vísceras, 6 minutos. Side puller, 6 minutos. Transferencia 1, 6 minutos. Transferencia 2, 5 minutos. Cajón 2, 3 minutos.">Ranking de minutos de mantenimiento por equipo, semana 48.</canvas>
+      <canvas id="mantChart48" role="img" aria-label="Ranking de minutos de mantenimiento por equipo, semana 48: retrainer 1, 20 minutos. Side puller, 19 minutos. Cajón 1, 9 minutos. Sierra de pecho, 8 minutos. Cambio automático, 7 minutos. Sierra de dividir, 7 minutos. Cinta de vísceras, 6 minutos. Transferencia 1, 6 minutos. Transferencia 2, 5 minutos. Cajón 2, 3 minutos.">Ranking de minutos de mantenimiento por equipo, semana 48.</canvas>
     </div>
   </div>
 
   <div class="card">
     <div class="card-head">
       <div>
-        <p class="card-title">Acumulado a la fecha — macro-categoría</p>
-        <p class="card-sub">284 min perdidos en 3 días cargados (falta viernes)</p>
+        <p class="card-title">Acumulado semanal — macro-categoría</p>
+        <p class="card-sub">312 minutos perdidos en la semana</p>
       </div>
     </div>
     <div class="macro-num-grid">
       <div class="macro-num" style="background:var(--teal-soft);">
         <p class="mn-label" style="color:var(--teal);">Descansos y pausas</p>
-        <p class="mn-val" style="color:var(--teal);">152</p>
-        <p class="mn-pct" style="color:var(--teal);">54% del total</p>
+        <p class="mn-val" style="color:var(--teal);">162</p>
+        <p class="mn-pct" style="color:var(--teal);">52% del total</p>
       </div>
       <div class="macro-num" style="background:var(--blue-soft);">
         <p class="mn-label" style="color:var(--blue);">Mantenimiento y equipos</p>
-        <p class="mn-val" style="color:var(--blue);">62</p>
-        <p class="mn-pct" style="color:var(--blue);">22% del total</p>
+        <p class="mn-val" style="color:var(--blue);">75</p>
+        <p class="mn-pct" style="color:var(--blue);">24% del total</p>
       </div>
       <div class="macro-num" style="background:var(--amber-soft);">
         <p class="mn-label" style="color:var(--amber);">Parada sin causa</p>
         <p class="mn-val" style="color:var(--amber);">30</p>
-        <p class="mn-pct" style="color:var(--amber);">11% del total</p>
+        <p class="mn-pct" style="color:var(--amber);">10% del total</p>
       </div>
       <div class="macro-num" style="background:#FDF0FA;">
         <p class="mn-label" style="color:#B0339A;">Cambio de hoja de sierra</p>
@@ -4630,8 +4638,8 @@
       </div>
       <div class="macro-num" style="background:var(--green-soft);">
         <p class="mn-label" style="color:var(--green);">Manejo animal / ingreso</p>
-        <p class="mn-val" style="color:var(--green);">9</p>
-        <p class="mn-pct" style="color:var(--green);">3% del total</p>
+        <p class="mn-val" style="color:var(--green);">14</p>
+        <p class="mn-pct" style="color:var(--green);">4% del total</p>
       </div>
       <div class="macro-num" style="background:var(--cyan-soft);">
         <p class="mn-label" style="color:var(--cyan);">Producción</p>
@@ -4645,36 +4653,240 @@
       </div>
     </div>
     <div style="position:relative;width:100%;height:260px;">
-      <canvas id="donutChart48" role="img" aria-label="Ranking de minutos por macro categoría en la semana 48 acumulado a la fecha: descansos y pausas 152 minutos 54%, mantenimiento y equipos 62 minutos 22%, parada sin causa 30 minutos 11%, cambio de hoja de sierra 15 minutos 5%, manejo animal 9 minutos 3%, producción 8 minutos 3%, rabino y degüello 8 minutos 3%.">Ranking de macro categorías, semana 48.</canvas>
+      <canvas id="donutChart48" role="img" aria-label="Ranking de minutos por macro categoría en la semana 48: descansos y pausas 162 minutos 52%, mantenimiento y equipos 75 minutos 24%, parada sin causa 30 minutos 10%, cambio de hoja de sierra 15 minutos 5%, manejo animal 14 minutos 4%, producción 8 minutos 3%, rabino y degüello 8 minutos 3%.">Ranking de macro categorías, semana 48.</canvas>
     </div>
   </div>
 
   <div class="insight-grid">
-    <div class="insight" style="border-left:4px solid var(--green);">
-      <span class="itag tag-green">Buen ritmo</span>
-      <h4>Tres días sobre plan: +13, +1 y +18 (+32 en conjunto)</h4>
-      <p>El jueves cerró en 778 contra 760. El déficit acumulado de -588 corresponde solo al viernes, que todavía no se cargó: con el plan de 620 cumplido, la semana cerraría en 2.932 contra 2.900 (+32).</p>
+    <div class="insight" style="border-left:4px solid var(--teal);">
+      <span class="itag tag-green">Cierre de semana</span>
+      <h4>Semana completa: 2.804 / 2.900 (96,7%), déficit -96</h4>
+      <p>Martes, miércoles y jueves superaron su plan (+13, +1 y +18, en total +32); el viernes cerró en 492 contra un plan de 620 (-128; -8 respecto de la faena bajada a 500) y explica todo el déficit de la semana.</p>
+    </div>
+    <div class="insight" style="border-left:4px solid var(--amber);">
+      <span class="itag" style="background:var(--amber-soft);color:var(--amber);">Aclaración</span>
+      <h4>Viernes: faena bajada a 500, cerró en 492 (solo rito Israel)</h4>
+      <p>El plan del viernes (620) se bajó a 500 y la faena cerró en 492, a 8 cabezas de lo programado; todas fueron Israel, sin rito Musulmán. Con ese horario la capacidad teórica era de 558 cabezas.</p>
     </div>
     <div class="insight" style="border-left:4px solid var(--red);">
-      <span class="itag tag-red">Nuevo</span>
-      <h4>Tres descarrilamientos el jueves — 18 min</h4>
-      <p>Se descarriló una roldana en transferencia 2 (5'), una manea en el cambio automático (7') y se trabó una manea en transferencia 1 (6'). Los tres apuntan al riel y a los elementos de arrastre: conviene una revisión conjunta.</p>
+      <span class="itag tag-red">A seguir</span>
+      <h4>Side puller — 19 min: acople de aire y manopla</h4>
+      <p>El martes se rompió el acople de aire (6') y el viernes hubo que soldar la manopla dos veces (13'). Con Retrainer 1 (20') son los dos equipos con más minutos de mantenimiento de la semana.</p>
     </div>
     <div class="insight" style="border-left:4px solid var(--blue);">
-      <span class="itag tag-blue">A seguir</span>
-      <h4>Retrainer 1 lidera con 20 min; Cajón 1 llega a 9 min</h4>
-      <p>Retrainer 1 no tuvo eventos nuevos el jueves. Cajón 1 repite fallas de la puerta lateral (no abría el martes y falló el jueves) y Cajón 2 tuvo un fallo del sensor de la puerta lateral (3').</p>
-    </div>
-    <div class="insight" style="border-left:4px solid var(--gray);">
-      <span class="itag tag-blue">Pendiente</span>
-      <h4>Falta viernes para cerrar la semana</h4>
-      <p>Vista parcial (3 de 4 días de faena): el plan del viernes es 620 y el faltante para el plan semanal de 2.900 es 588 cabezas.</p>
+      <span class="itag tag-blue">Riel</span>
+      <h4>Tres descarrilamientos el jueves — 18 min</h4>
+      <p>Roldana en transferencia 2 (5'), manea en el cambio automático (7') y manea trabada en transferencia 1 (6'). Sin eventos nuevos el viernes; conviene revisar el riel y los elementos de arrastre.</p>
     </div>
   </div>
 
 </div>
 </div>
 <!-- ============ FIN SEMANA 48 ============ -->
+
+<!-- ============ SEMANA 49 (EN CURSO) ============ -->
+<div class="tab-panel" id="w49">
+<div class="wrap">
+
+  <div class="banner">Plan: lunes 600, miércoles 800, jueves 800 y viernes 750. <b>Plan del martes 01/12: pendiente de confirmar</b> (no figura en el plan semanal informado, por eso no se incluye en el total del plan). Semana en curso: lunes y martes cargados.</div>
+
+  <div class="kpis">
+    <div class="kpi">
+      <p class="label">Producido acumulado</p>
+      <p class="value">1.415</p>
+      <span class="delta delta-blue">cab. en 2 días (601 + 814)</span>
+    </div>
+    <div class="kpi">
+      <p class="label">Plan por cumplir (miércoles a viernes)</p>
+      <p class="value" style="color:var(--amber);">2.350</p>
+      <span class="delta delta-amber">cab. (800 + 800 + 750)</span>
+    </div>
+    <div class="kpi">
+      <p class="label">Minutos perdidos (sin descansos)</p>
+      <p class="value" style="color:var(--amber);">55</p>
+      <span class="delta delta-amber">≈ 0,9 hs</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <p class="card-title">Cumplimiento por día — plan vs. real <span style="color:var(--mute);font-weight:600;font-size:14px;">(Semana 49, en curso)</span></p>
+        <p class="card-sub">Número grande = real. Debajo, plan y diferencia.</p>
+      </div>
+    </div>
+    <div class="compl-grid">
+      <div class="compl-card">
+        <p class="cday">Lunes 30/11</p><p class="creal">601</p><p class="cplan">plan 600</p>
+        <div class="cbar-track"><div class="cbar-fill" style="width:100%;background:var(--green);"></div></div>
+        <span class="cdif" style="background:var(--green-soft);color:var(--green);">+1</span>
+        <p style="font-size:10px;color:var(--amber);font-weight:700;margin:6px 0 0;">Faena cortada 15 min antes de las 14h</p>
+        <p style="font-size:10px;color:var(--mute);margin:4px 0 0;">cap. teórica: 708 cab.</p>
+      </div>
+      <div class="compl-card">
+        <p class="cday">Martes 01/12</p><p class="creal">814</p><p class="cplan">plan s/d</p>
+        <div class="cbar-track"><div class="cbar-fill" style="width:100%;background:var(--gray);"></div></div>
+        <span class="cdif" style="background:#EFF0F3;color:var(--mute);font-size:12px;">sin plan</span>
+        <p style="font-size:10px;color:var(--mute);margin:6px 0 0;">cap. teórica: 917 cab.</p>
+      </div>
+      <div class="compl-card pending">
+        <p class="cday">Miércoles 02/12</p>
+        <div class="pend-icon">—</div>
+        <p class="pend-txt">plan 800 · pendiente</p>
+      </div>
+      <div class="compl-card pending">
+        <p class="cday">Jueves 03/12</p>
+        <div class="pend-icon">—</div>
+        <p class="pend-txt">plan 800 · pendiente</p>
+      </div>
+      <div class="compl-card pending">
+        <p class="cday">Viernes 04/12</p>
+        <div class="pend-icon">—</div>
+        <p class="pend-txt">plan 750 · pendiente</p>
+      </div>
+      <div class="compl-card total">
+        <p class="cday">Total semana (a la fecha)</p><p class="creal">1.415</p><p class="cplan">plan conocido 2.950 (sin martes)</p>
+        <div class="cbar-track" style="background:#3A3D48;"><div class="cbar-fill" style="width:48%;background:var(--amber);"></div></div>
+        <span class="cdif" style="background:var(--amber);color:#fff;font-size:12px;">faltan 2.350</span>
+        <p style="font-size:10.5px;color:#8B90A0;margin:8px 0 0;line-height:1.4;">Capacidad teórica de los 2 días: <b style="color:#C7CAD3;">1.625 cab.</b> (16,3 hs productivas, sin descansos)</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <p class="card-title">Ranking de frecuencia — todas las causas</p>
+        <p class="card-sub">Cuántas veces ocurrió cada problema en la semana (no importa cuántos minutos costó cada vez)</p>
+      </div>
+    </div>
+    <table class="freq">
+      <thead><tr><th>Causa</th><th>Equipo</th><th>Categoría</th><th>Frecuencia</th><th>Días</th><th>Minutos</th><th>Cab. equiv.</th><th>Prom./evento</th></tr></thead>
+      <tbody id="tableBody-w49"></tbody>
+    </table>
+    <p style="font-size:11.5px;color:var(--mute);margin:8px 0 0;line-height:1.5;">
+      <b>Cab. equiv.</b> = minutos × 100/60 (referencia: meta de 100 cab/h) para causas que afectan a toda la línea. Para eventos de <b>un solo cajón</b>, se usa minutos × 50/60, porque el otro cajón sigue produciendo. Los descansos no se convierten a cabezas. Las paradas operativas del martes (13h, 14h y 15h) no tienen minutos informados y no se suman.
+    </p>
+    <div style="position:relative;width:100%;height:260px;margin-top:18px;">
+      <canvas id="freqChart49" role="img" aria-label="Ranking de frecuencia de causas de pérdida de tiempo en la semana 49 acumulado a la fecha.">Ranking de frecuencia de causas, semana 49.</canvas>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <p class="card-title">Minutos perdidos por problema, día a día</p>
+        <p class="card-sub">Valor real junto a cada barra. Color = macro-categoría.</p>
+      </div>
+    </div>
+    <div class="day-grid">
+      <div class="day-card">
+        <p class="dname">Lunes 30/11</p><p class="dsub">78 min totales · faena cortada 15 min antes de las 14h · Israel 400 · USA 201</p>
+        <div class="prow"><span class="plabel">Descanso (2do)</span><div class="ptrack"><div class="pfill" style="width:100%;background:var(--teal);"></div></div><span class="pval">30</span></div>
+        <div class="prow"><span class="plabel">Producción (esperamos el equipo USA)</span><div class="ptrack"><div class="pfill" style="width:50%;background:var(--cyan);"></div></div><span class="pval">15</span></div>
+        <div class="prow"><span class="plabel">Descanso (1ro)</span><div class="ptrack"><div class="pfill" style="width:33%;background:var(--teal);"></div></div><span class="pval">10</span></div>
+        <div class="prow"><span class="plabel">Maneas (se descarriló la manea en el cambio)</span><div class="ptrack"><div class="pfill" style="width:20%;background:var(--blue);"></div></div><span class="pval">6</span></div>
+        <div class="prow"><span class="plabel">Noria 2 (pernos fusibles)</span><div class="ptrack"><div class="pfill" style="width:17%;background:var(--blue);"></div></div><span class="pval">5</span></div>
+        <div class="prow"><span class="plabel">Transferencia 1 (se trabó una manea)</span><div class="ptrack"><div class="pfill" style="width:17%;background:var(--blue);"></div></div><span class="pval">5</span></div>
+        <div class="prow"><span class="plabel">Transferencia 1 (operario en aprendizaje)</span><div class="ptrack"><div class="pfill" style="width:13%;background:var(--cyan);"></div></div><span class="pval">4</span></div>
+        <div class="prow"><span class="plabel">Cajón 2 (sensor, no descarga)</span><div class="ptrack"><div class="pfill" style="width:10%;background:var(--blue);"></div></div><span class="pval">3</span></div>
+      </div>
+      <div class="day-card">
+        <p class="dname">Martes 01/12</p><p class="dsub">67 min totales · Israel 500 · resto 314 (rito sin anotar en la planilla)</p>
+        <div class="prow"><span class="plabel">Descanso (2do)</span><div class="ptrack"><div class="pfill" style="width:100%;background:var(--teal);"></div></div><span class="pval">40</span></div>
+        <div class="prow"><span class="plabel">Descanso (1ro)</span><div class="ptrack"><div class="pfill" style="width:25%;background:var(--teal);"></div></div><span class="pval">10</span></div>
+        <div class="prow"><span class="plabel">Transferencia 2 (se cortó el tendón)</span><div class="ptrack"><div class="pfill" style="width:18%;background:var(--blue);"></div></div><span class="pval">7</span></div>
+        <div class="prow"><span class="plabel">Sierra de dividir (cambio de hoja)</span><div class="ptrack"><div class="pfill" style="width:15%;background:#B0339A;"></div></div><span class="pval">6</span></div>
+        <div class="prow"><span class="plabel">Cajones (llegaron tarde los rabinos de Israel)</span><div class="ptrack"><div class="pfill" style="width:10%;background:var(--purple);"></div></div><span class="pval">4</span></div>
+        <div class="prow"><span class="plabel">Paradas operativas, 13h, 14h y 15h (sin cuantificar)</span><div class="ptrack"><div class="pfill" style="width:5%;background:var(--cyan);opacity:0.4;"></div></div><span class="pval">s/d</span></div>
+      </div>
+    </div>
+    <div class="legend">
+      <span><span class="dot" style="background:var(--blue)"></span>Mantenimiento y equipos</span>
+      <span><span class="dot" style="background:var(--teal)"></span>Descansos y pausas</span>
+      <span><span class="dot" style="background:var(--cyan)"></span>Producción</span>
+      <span><span class="dot" style="background:var(--purple)"></span>Rabino / degüello</span>
+      <span><span class="dot" style="background:#B0339A"></span>Cambio de hoja de sierra</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <p class="card-title">Detalle de mantenimiento — 26 min</p>
+        <p class="card-sub">Transferencia 2 (7 min) y las maneas (6 min) encabezan; Transferencia 1 sumó además 5 min por manea trabada</p>
+      </div>
+    </div>
+    <div style="position:relative;width:100%;height:230px;">
+      <canvas id="mantChart49" role="img" aria-label="Ranking de minutos de mantenimiento por equipo, semana 49: transferencia 2, 7 minutos. Maneas, 6 minutos. Noria 2, 5 minutos. Transferencia 1, 5 minutos. Cajón 2, 3 minutos.">Ranking de minutos de mantenimiento por equipo, semana 49.</canvas>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div>
+        <p class="card-title">Acumulado semanal — macro-categoría</p>
+        <p class="card-sub">145 minutos perdidos a la fecha</p>
+      </div>
+    </div>
+    <div class="macro-num-grid">
+      <div class="macro-num" style="background:var(--teal-soft);">
+        <p class="mn-label" style="color:var(--teal);">Descansos y pausas</p>
+        <p class="mn-val" style="color:var(--teal);">90</p>
+        <p class="mn-pct" style="color:var(--teal);">62% del total</p>
+      </div>
+      <div class="macro-num" style="background:var(--blue-soft);">
+        <p class="mn-label" style="color:var(--blue);">Mantenimiento y equipos</p>
+        <p class="mn-val" style="color:var(--blue);">26</p>
+        <p class="mn-pct" style="color:var(--blue);">18% del total</p>
+      </div>
+      <div class="macro-num" style="background:var(--cyan-soft);">
+        <p class="mn-label" style="color:var(--cyan);">Producción</p>
+        <p class="mn-val" style="color:var(--cyan);">19</p>
+        <p class="mn-pct" style="color:var(--cyan);">13% del total</p>
+      </div>
+      <div class="macro-num" style="background:#FDF0FA;">
+        <p class="mn-label" style="color:#B0339A;">Cambio de hoja de sierra</p>
+        <p class="mn-val" style="color:#B0339A;">6</p>
+        <p class="mn-pct" style="color:#B0339A;">4% del total</p>
+      </div>
+      <div class="macro-num" style="background:var(--purple-soft);">
+        <p class="mn-label" style="color:var(--purple);">Rabino / degüello</p>
+        <p class="mn-val" style="color:var(--purple);">4</p>
+        <p class="mn-pct" style="color:var(--purple);">3% del total</p>
+      </div>
+    </div>
+    <div style="position:relative;width:100%;height:220px;">
+      <canvas id="donutChart49" role="img" aria-label="Ranking de minutos por macro categoría en la semana 49: descansos y pausas 90 minutos 62%, mantenimiento y equipos 26 minutos 18%, producción 19 minutos 13%, cambio de hoja de sierra 6 minutos 4%, rabino y degüello 4 minutos 3%.">Ranking de macro categorías, semana 49.</canvas>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight" style="border-left:4px solid var(--teal);">
+      <span class="itag tag-green">Avance</span>
+      <h4>1.415 cabezas en dos días: lunes 601 (+1 vs. plan), martes 814</h4>
+      <p>El lunes cerró en el plan (601 / 600) con la faena cortada 15 min antes de las 14h. El martes superó las 800 cabezas, pero su plan no figura en el plan semanal informado. Faltan 2.350 cabezas para el plan de miércoles a viernes.</p>
+    </div>
+    <div class="insight" style="border-left:4px solid var(--amber);">
+      <span class="itag" style="background:var(--amber-soft);color:var(--amber);">Aclaración</span>
+      <h4>Plan del martes 01/12 pendiente de confirmar</h4>
+      <p>El plan semanal informado (lunes 600, miércoles a jueves 800, viernes 750) no incluye el martes. Hasta confirmarlo, el total del plan es 2.950 (sin martes) y no se calcula el cumplimiento semanal.</p>
+    </div>
+    <div class="insight" style="border-left:4px solid var(--blue);">
+      <span class="itag tag-blue">Riel</span>
+      <h4>Maneas y transferencias — 24 min en 4 eventos</h4>
+      <p>Manea descarrilada en el cambio (6'), manea trabada en transferencia 1 (5'), operario en aprendizaje en transferencia 1 (4') y tendón cortado en transferencia 2 (7'). Conviene revisar los elementos de arrastre y la capacitación en ese puesto.</p>
+    </div>
+    <div class="insight" style="border-left:4px solid var(--purple);">
+      <span class="itag" style="background:var(--purple-soft);color:var(--purple);">A seguir</span>
+      <h4>Espera del equipo USA el lunes — 15 min</h4>
+      <p>Es el mayor evento no mecánico del lunes. El martes los rabinos de Israel llegaron tarde (4') y hubo paradas operativas a las 13h, 14h y 15h sin minutos informados.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+<!-- ============ FIN SEMANA 49 ============ -->
 
 
 
@@ -6078,21 +6290,23 @@ allCharts.push(new Chart(document.getElementById('donutChart47'), {
 }));
 
 const dataW48 = [
-  {causa:'Descanso', cat:'Descanso', equipo:null, freq:9, dias:3, min:152},
+  {causa:'Descanso', cat:'Descanso', equipo:null, freq:10, dias:4, min:162},
   {causa:'Parada sin causa (terminó la faena 30 min antes)', cat:'Parada sin causa', equipo:null, freq:1, dias:1, min:30},
   {causa:'Retrainer 1 (no funciona / soldar parte de la cadena)', cat:'Mantenimiento', equipo:null, freq:2, dias:2, min:20},
+  {causa:'Side puller (soldar manopla)', cat:'Mantenimiento', equipo:null, freq:2, dias:1, min:13},
+  {causa:'Side puller (se rompió el acople de aire)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:6},
   {causa:'Cajón 1 (puerta lateral: no abre / falla)', cat:'Mantenimiento', equipo:'Cajón 1', freq:2, dias:2, min:9},
   {causa:'Cajón 2 (sensor puerta lateral)', cat:'Mantenimiento', equipo:'Cajón 2', freq:1, dias:1, min:3},
   {causa:'Cambio automático (se descarriló una manea)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:7},
   {causa:'Transferencia 1 (se trabó una manea)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:6},
   {causa:'Transferencia 2 (se descarriló una roldana)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:5},
   {causa:'Cinta de vísceras (pernos fusibles)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:6},
-  {causa:'Side puller (se rompió el acople de aire)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:6},
   {causa:'Sierra de pecho (cambio de sierra)', cat:'Operativo', equipo:null, freq:1, dias:1, min:8},
   {causa:'Sierra de dividir (cambio de hoja)', cat:'Operativo', equipo:null, freq:1, dias:1, min:7},
   {causa:'Parada operativa (marcar un desvío operativo)', cat:'Producción', equipo:null, freq:1, dias:1, min:5},
   {causa:'Pala menudencia (retraso a la vuelta del descanso operativo)', cat:'Producción', equipo:null, freq:1, dias:1, min:3},
   {causa:'Cajón (se levantó un animal)', cat:'Manejo animal', equipo:null, freq:1, dias:1, min:6},
+  {causa:'Down puller (se cayó un animal)', cat:'Manejo animal', equipo:null, freq:1, dias:1, min:5},
   {causa:'Se levantó un animal (problema en el degüello)', cat:'Manejo animal', equipo:null, freq:1, dias:1, min:3},
   {causa:'Degüello (llegaron tarde los rabinos)', cat:'Rabino/degüello', equipo:null, freq:2, dias:2, min:8},
 ];
@@ -6102,8 +6316,8 @@ buildFreqSection(dataW48, 'freqChart48', 'tableBody-w48', {'Cajón 2':0, 'Cajón
 allCharts.push(new Chart(document.getElementById('mantChart48'), {
   type:'bar',
   data:{
-    labels:['Retrainer 1','Cajón 1','Sierra de pecho','Cambio automático','Sierra de dividir','Cinta de vísceras','Side puller','Transferencia 1','Transferencia 2','Cajón 2'],
-    datasets:[{ data:[20,9,8,7,7,6,6,6,5,3], backgroundColor:'#2F5FE0', borderRadius:6, barThickness:18 }]
+    labels:['Retrainer 1','Side puller','Cajón 1','Sierra de pecho','Cambio automático','Sierra de dividir','Cinta de vísceras','Transferencia 1','Transferencia 2','Cajón 2'],
+    datasets:[{ data:[20,19,9,8,7,7,6,6,5,3], backgroundColor:'#2F5FE0', borderRadius:6, barThickness:18 }]
   },
   options:{
     indexAxis:'y', responsive:true, maintainAspectRatio:false,
@@ -6120,7 +6334,7 @@ allCharts.push(new Chart(document.getElementById('donutChart48'), {
   type:'bar',
   data:{
     labels:['Descansos y pausas','Mantenimiento y equipos','Parada sin causa','Cambio de hoja de sierra','Manejo animal','Producción','Rabino / degüello'],
-    datasets:[{data:[152,62,30,15,9,8,8], backgroundColor:[C_DESC,C_MANT,C_PAR,'#B0339A',C_MAN,C_PROD,C_RAB], borderRadius:6, barThickness:20}]
+    datasets:[{data:[162,75,30,15,14,8,8], backgroundColor:[C_DESC,C_MANT,C_PAR,'#B0339A',C_MAN,C_PROD,C_RAB], borderRadius:6, barThickness:20}]
   },
   options:{
     indexAxis:'y', responsive:true, maintainAspectRatio:false,
@@ -6128,12 +6342,67 @@ allCharts.push(new Chart(document.getElementById('donutChart48'), {
       legend:{display:false},
       datalabels:{
         color:'#12141C', anchor:'end', align:'right', font:{weight:800, size:12},
-        formatter:(v)=>{ const total=284; return v+' min · '+Math.round(v/total*100)+'%'; }
+        formatter:(v)=>{ const total=312; return v+' min · '+Math.round(v/total*100)+'%'; }
       }
     },
     layout:{padding:{right:70}},
     scales:{
-      x:{grid:{color:'#EEEFF3'}, ticks:{font:{size:11}}, suggestedMax:175},
+      x:{grid:{color:'#EEEFF3'}, ticks:{font:{size:11}}, suggestedMax:190},
+      y:{grid:{display:false}, ticks:{font:{size:12,weight:600}, color:'#12141C'}}
+    }
+  }
+}));
+
+const dataW49 = [
+  {causa:'Descanso', cat:'Descanso', equipo:null, freq:4, dias:2, min:90},
+  {causa:'Transferencia 2 (se cortó el tendón)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:7},
+  {causa:'Maneas (se descarriló la manea en el cambio)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:6},
+  {causa:'Noria 2 (pernos fusibles)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:5},
+  {causa:'Transferencia 1 (se trabó una manea)', cat:'Mantenimiento', equipo:null, freq:1, dias:1, min:5},
+  {causa:'Cajón 2 (sensor, no descarga)', cat:'Mantenimiento', equipo:'Cajón 2', freq:1, dias:1, min:3},
+  {causa:'Sierra de dividir (cambio de hoja)', cat:'Operativo', equipo:null, freq:1, dias:1, min:6},
+  {causa:'Espera del equipo USA', cat:'Producción', equipo:null, freq:1, dias:1, min:15},
+  {causa:'Transferencia 1 (operario en aprendizaje)', cat:'Producción', equipo:null, freq:1, dias:1, min:4},
+  {causa:'Cajones (llegaron tarde los rabinos de Israel)', cat:'Rabino/degüello', equipo:null, freq:1, dias:1, min:4},
+];
+
+buildFreqSection(dataW49, 'freqChart49', 'tableBody-w49', {'Cajón 2':0, 'Cajón 1':1});
+
+allCharts.push(new Chart(document.getElementById('mantChart49'), {
+  type:'bar',
+  data:{
+    labels:['Transferencia 2','Maneas','Noria 2','Transferencia 1','Cajón 2'],
+    datasets:[{ data:[7,6,5,5,3], backgroundColor:'#2F5FE0', borderRadius:6, barThickness:18 }]
+  },
+  options:{
+    indexAxis:'y', responsive:true, maintainAspectRatio:false,
+    plugins:{ legend:{display:false}, datalabels:{ color:'#12141C', anchor:'end', align:'right', font:{weight:800, size:12}, formatter:(v)=> v + ' min' } },
+    layout:{padding:{right:40}},
+    scales:{
+      x:{grid:{color:'#EEEFF3'}, ticks:{font:{size:11}}, suggestedMax:9},
+      y:{grid:{display:false}, ticks:{font:{size:12,weight:600}, color:'#12141C'}}
+    }
+  }
+}));
+
+allCharts.push(new Chart(document.getElementById('donutChart49'), {
+  type:'bar',
+  data:{
+    labels:['Descansos y pausas','Mantenimiento y equipos','Producción','Cambio de hoja de sierra','Rabino / degüello'],
+    datasets:[{data:[90,26,19,6,4], backgroundColor:[C_DESC,C_MANT,C_PROD,'#B0339A',C_RAB], borderRadius:6, barThickness:20}]
+  },
+  options:{
+    indexAxis:'y', responsive:true, maintainAspectRatio:false,
+    plugins:{
+      legend:{display:false},
+      datalabels:{
+        color:'#12141C', anchor:'end', align:'right', font:{weight:800, size:12},
+        formatter:(v)=>{ const total=145; return v+' min · '+Math.round(v/total*100)+'%'; }
+      }
+    },
+    layout:{padding:{right:70}},
+    scales:{
+      x:{grid:{color:'#EEEFF3'}, ticks:{font:{size:11}}, suggestedMax:110},
       y:{grid:{display:false}, ticks:{font:{size:12,weight:600}, color:'#12141C'}}
     }
   }
@@ -6157,7 +6426,8 @@ const periods = {
   w45: 'Semana 45 · 02—06 nov<span>Meta: 100 cab/h</span>',
   w46: 'Semana 46 · 09—13 nov (en curso)<span>Meta: 100 cab/h</span>',
   w47: 'Semana 47 · 16—20 nov<span>Meta: 100 cab/h</span>',
-  w48: 'Semana 48 · 23—27 nov (en curso)<span>Meta: 100 cab/h</span>'
+  w48: 'Semana 48 · 23—27 nov<span>Meta: 100 cab/h</span>',
+  w49: 'Semana 49 · 30 nov—04 dic (en curso)<span>Meta: 100 cab/h</span>'
 };
 
 function showTab(id){
